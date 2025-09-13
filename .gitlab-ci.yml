@@ -1,0 +1,10 @@
+stages:
+  - test
+
+test/test1:
+  stage: test
+  variables:
+    REPOSITORY: "edl/raw_to_ods_edl"
+  image: amazon/aws-cli:2.18.10
+  script:
+    - echo hello
