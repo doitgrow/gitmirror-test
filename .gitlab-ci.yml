@@ -4,7 +4,7 @@ stages:
 test/test1:
   stage: test
   rules:
-  - if: '$CI_COMMIT_BRANCH == "dev" && $CI_COMMIT_MESSAGE =~ /(?i)build/
+  - if: $CI_COMMIT_BRANCH == "dev" && $CI_COMMIT_MESSAGE =~ /(?i)build/
   variables:
     REPOSITORY: "edl/raw_to_ods_edl"
   image: amazon/aws-cli:2.18.10
